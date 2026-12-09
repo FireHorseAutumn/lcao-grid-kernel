@@ -85,6 +85,16 @@ installed g++-16 headers (same pattern as
 - `tests/`, `benchmarks/bench_grid.cpp`: the CTest gates and the timing
   sweep (JSON with raw per-rep timings and machine metadata).
 
+## Future directions / restart
+
+- **Activation:** owner review must identify a concrete consumer or reuse
+  question; no new implementation or optimization queue is active.
+- **Next action:** decide whether the microkernel, synthetic workload, or
+  validation harness is the useful artifact, then explicitly scope any
+  integration study.
+- **First gate:** CTest 3/3 for harmonics, CPU reference, and all four GPU
+  modes, followed by reproduction of the selected baseline before timing.
+
 ## Deeper reading
 
 - `docs/RUNGS.md`: the full record: workload definition, gate detail,
